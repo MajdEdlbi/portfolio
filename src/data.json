@@ -1,0 +1,418 @@
+{
+  "headerData": {
+    "logoDark": "/images/logo.svg",
+    "logoLight": "/images/logo-light.svg"
+  },
+  "heroData": {
+    "title": "My name<br />is <b>Majd</b> <span><br />Aledelbi</span>",
+    "subTitle": "<span>Software Developer</span>",
+    "ImgLink": "/images/home-banner.png",
+    "phone": "+966 58 182 64 62",
+    "email": "majd.edelbi@gmail.com",
+    "btnText": "Take the step",
+    "socialData": [
+      {
+        "link": "https://wa.me/966581826462",
+        "icon": "whatsapp"
+      },
+      {
+        "link": "https://www.linkedin.com/in/majd-aledelbi-123129234/",
+        "icon": "linkedin"
+      },
+      {
+        "link": "https://github.com/MajdEdlbi",
+        "icon": "github"
+      }
+    ]
+  },
+  "aboutData": {
+    "aboutLeft": {
+      "ImgLink": "/images/about-banner.png",
+      "name": "Majd Aledelbi",
+      "designation": "Software Developer <span>based in</span> Riyadh",
+      "resumeCv": "/Resume.pdf"
+    },
+    "aboutRight": {
+      "aboutText": "A skilled software engineer is focused on developing robust and scalable solutions. Proficient in React, Next JS, JavaScript, PHP, and various front-end technologies, I am seeking to apply my technical skills and obtain new ones by working on solutions that have a direct impact on the market.”.",
+      "contactInfo": [
+        {
+          "icon": "phone",
+          "data": "+966 58 182 64 62"
+        },
+        {
+          "icon": "person",
+          "data": "Majd Aledelbi"
+        },
+        {
+          "icon": "envelope",
+          "data": "majd.edelbi@gmail.com"
+        },
+        {
+          "icon": "pin",
+          "data": "Riyadh, Saudi Arabia"
+        }
+      ],
+      "archivement": [
+        {
+          "number": "2+",
+          "meta": "Years <br /> experience...",
+          "text": "Hello there! I'm Majd Aledelbi — a passionate Software Developer with a strong focus on building efficient, scalable, and user-friendly applications."
+        },
+{
+  "number": "∞",
+  "meta": "Ideas <br /> in Motion",
+  "text": "I turn curiosity into code — always exploring, experimenting, and building things that push boundaries."
+}
+
+      ],
+      "note": "“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Faucibus sed sit ultrices et sed metus sollicitudin.”"
+    }
+  },
+  "experienceData": {
+    "text": "A skilled software engineer is focused on developing robust and scalable solutions.",
+    "resumeCv": "/Resume.pdf",
+    "experience": [
+      {
+        "start": "2024",
+        "end": "Present",
+        "title": "Full stack developer",
+        "subtitle": "Marcom Arabia"
+      }
+    ]
+  },
+ "serviceData": [
+
+    {
+    "title": "PowerApps — Udemy",
+    "heading": "Low-code development for business solutions",
+    "triger": "Six",
+    "imgLink": "https://udemy-certificate.s3.amazonaws.com/image/UC-347b637d-c51f-4290-9ed3-958d3d0e5507.jpg?v=1758142011000",
+    "text": "Specialized in creating low-code business solutions using Microsoft Power Platform — including Canvas Apps, Model-Driven Apps, Power BI dashboards, and CRM integrations to streamline workflows and enhance business processes."
+
+  },
+    {
+    "title": "IBM DevOps & Software Engineering Professional Certificate",
+    "heading": "Mastering modern DevOps practices and agile software delivery",
+    "triger": "Two",
+    "imgLink": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~7WN1JH7GMN53/CERTIFICATE_LANDING_PAGE~7WN1JH7GMN53.jpeg",
+    "text": "Gained hands-on expertise in CI/CD pipelines, cloud development, and software engineering best practices using Docker and GitHub Actions to streamline workflows and automate deployments."
+  },
+  {
+    "title": "Data Fundamentals — IBM",
+    "heading": "Understanding data analytics and management",
+    "triger": "Three",
+    "imgLink": "https://images.credly.com/images/edaf0f19-2df0-4759-8871-7b1b44687f53/image.png",
+    "text": "Explored data processing, analysis, and visualization concepts using Python and SQL. Developed an understanding of how data supports business intelligence and decision-making."
+  },
+  {
+    "title": "Bachelor’s Degree in Software engineering",
+    "heading": "Bahcesehir university - Istanbul",
+    "triger": "One",
+    "imgLink": "https://cdn.bau.edu.tr/news/jookxru1v3cra-certficate%20web%20copy.jpg",
+    "text": "Earned a Bachelor’s degree in Software Engineering, where I developed strong analytical thinking, algorithmic knowledge, and a passion for creating efficient, modern digital solutions."
+  },
+ 
+  {
+    "title": "Principles of UX/UI Design — Meta",
+    "heading": "Designing user-centric experiences",
+    "triger": "Four",
+    "imgLink": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~51SWAKIMRUJI/CERTIFICATE_LANDING_PAGE~51SWAKIMRUJI.jpeg",
+    "text": "Learned to design intuitive, accessible, and visually appealing interfaces by applying human-centered design principles, usability testing, and design thinking methodologies."
+  },
+  {
+    "title": "Advanced React — Meta",
+    "heading": "Building modern, dynamic web interfaces",
+    "triger": "Five",
+    "imgLink": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~T3QKAAADPDVN/CERTIFICATE_LANDING_PAGE~T3QKAAADPDVN.jpeg",
+    "text": "Specialized in creating performant, component-driven React applications using hooks, context API, and best practices for scalability and maintainability."
+  },
+ 
+  {
+    "title": "Right Online Presence — Edraak",
+    "heading": "Personal branding and online professionalism",
+    "triger": "Seven",
+    "imgLink": "https://www.edraak.org/static/images/logo-light-big.87d620b0e24a.png",
+    "text": "Focused on digital identity, communication, and personal branding — enhancing my professional presence and network across online platforms."
+  }
+],
+  "portfolioData": [
+  {
+    "ImgLink": "/images/services-2.png",
+    "subTitle": "Marcom - Website",
+    "title": "Angular",
+    "link": "https://www.marietta.sa/en",
+    "paragraphList": [
+      {
+        "text": "The Marcom website was developed using Angular, delivering a dynamic and interactive user experience with smooth transitions and responsive design."
+      },
+      {
+        "text": "Built as a professional platform to showcase the company’s services, the site emphasizes performance, usability, and clean visual presentation without e-commerce functionality."
+      },
+      {
+        "text": "The structure features component-based architecture, modular code, and routing optimized for speed and maintainability."
+      },
+      {
+        "text": "Using Angular’s robust framework and modern design principles, the Marcom website ensures scalability, accessibility, and seamless performance across all devices."
+      }
+    ]
+  },
+    {
+      "ImgLink": "/images/services-3.png",
+  "subTitle": "Marietta - website",
+  "title": "Next js - Tailwind" ,
+  "link": "https://www.marietta.sa/en",
+  "paragraphList": [
+    {
+      "text": "The Marietta website was developed using Next.js and Tailwind CSS, providing a modern, fast, and responsive user experience for a leading blinds and curtains company."
+    },
+    {
+      "text": "Designed as an informative and visually appealing platform, the website highlights Marietta’s wide range of products and services without offering online shopping functionality."
+    },
+    {
+      "text": "It features a clean layout with smooth navigation, high-quality imagery, and well-structured sections that showcase the company’s craftsmanship and design expertise."
+    },
+    {
+      "text": "By leveraging the performance optimizations of Next.js and the flexibility of Tailwind CSS, the site ensures quick loading times, accessibility, and a seamless browsing experience across all devices."
+    }
+      ]
+    },
+    {
+      "ImgLink": "/images/services-4.png",
+      "subTitle": "COVID-19 Mobile App",
+      "title": "React native",
+      "link": "",
+      "paragraphList": [
+        {
+      "text": "This mobile application was developed using React Native to provide real-time COVID-19 updates, safety guidelines, and health tracking features. It delivers a smooth cross-platform experience across both Android and iOS devices."
+    },
+    {
+      "text": "The app integrates live data APIs to display global and local statistics, vaccination progress, and precautionary information in an intuitive and visually clear interface."
+    },
+    {
+      "text": "A key feature includes a symptom self-assessment tool and location-based alerts that notify users about high-risk areas using geolocation services."
+    },
+    {
+      "text": "Through efficient state management, modular design, and optimized performance, this project demonstrates the practical application of React Native for building impactful, user-focused mobile solutions."
+    }
+      ]
+    }
+  ],
+  "blogData": [
+    {
+      "ImgLink": "/images/blog-1.jpg",
+      "date": "12 July, 2022",
+      "delay": "700",
+      "title": "12 unique example of portfolio websites",
+      "paragraphList": [
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        }
+      ]
+    },
+    {
+      "ImgLink": "/images/blog-2.jpg",
+      "date": "11 July, 2022",
+      "delay": "800",
+      "title": "12 unique example of portfolio websites",
+      "paragraphList": [
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        }
+      ]
+    },
+    {
+      "ImgLink": "/images/blog-3.jpg",
+      "date": "10 July, 2022",
+      "delay": "900",
+      "title": "12 unique example of portfolio websites",
+      "paragraphList": [
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        }
+      ]
+    },
+    {
+      "ImgLink": "/images/blog-4.jpg",
+      "date": "10 July, 2022",
+      "delay": "1000",
+      "title": "12 unique example of portfolio websites",
+      "paragraphList": [
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."
+        },
+        {
+          "text": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        }
+      ]
+    }
+  ],
+ "sliderData": {
+  "testimonialInfo": {
+    "useFor": "skills",
+    "settings": {
+      "infinite": true,
+      "speed": 1500,
+      "autoplay": true,
+      "autoplaySpeed": 5000,
+      "slidesToShow": 2,
+      "slidesToScroll": 1,
+      "arrows": false,
+      "dots": true,
+      "responsive": [
+        {
+          "breakpoint": 991,
+          "settings": {
+            "slidesToShow": 1,
+            "autoplay": true
+          }
+        }
+      ]
+    },
+    "info": [
+      {
+        "imgLink": "/images/skills/react.png",
+        "name": "React.js",
+        "designation": "Frontend Framework",
+        "text": "Experienced in building dynamic and high-performance user interfaces using React components, hooks, and context API."
+      },
+      {
+        "imgLink": "/images/skills/nextjs.png",
+        "name": "Next.js",
+        "designation": "Full-Stack Framework",
+        "text": "Developing modern web applications with server-side rendering, static generation, and API routes using Next.js."
+      },
+      {
+        "imgLink": "/images/skills/tailwind.png",
+        "name": "Tailwind CSS",
+        "designation": "CSS Framework",
+        "text": "Creating responsive, modern UI designs with utility-first CSS classes and custom component styling using Tailwind."
+      },
+      {
+        "imgLink": "/images/skills/node.png",
+        "name": "Node.js",
+        "designation": "Backend Runtime",
+        "text": "Building scalable backend services, REST APIs, and integrations using Node.js and Express.js."
+      },
+      {
+        "imgLink": "/images/skills/typescript.png",
+        "name": "TypeScript",
+        "designation": "Typed JavaScript",
+        "text": "Enhancing project maintainability and code reliability with strong typing and modern JavaScript tooling."
+      },
+      {
+        "imgLink": "/images/skills/mongodb.png",
+        "name": "MongoDB",
+        "designation": "Database",
+        "text": "Designing and managing NoSQL databases for fast, flexible, and scalable data handling in web applications."
+      }
+    ]
+  },
+  "brandInfo": {
+    "useFor": "brand",
+    "settings": {
+      "infinite": true,
+      "speed": 1000,
+      "autoplay": true,
+      "autoplaySpeed": 3000,
+      "slidesToShow": 5,
+      "slidesToScroll": 1,
+      "arrows": false,
+      "responsive": [
+        {
+          "breakpoint": 991,
+          "settings": {
+            "slidesToShow": 4
+          }
+        },
+        {
+          "breakpoint": 767,
+          "settings": {
+            "slidesToShow": 3
+          }
+        }
+      ]
+    },
+    "info": [
+      { "imgLink": "/images/skills/react.png" },
+      { "imgLink": "/images/skills/nextjs.png" },
+      { "imgLink": "/images/skills/tailwind.png" },
+      { "imgLink": "/images/skills/node.png" },
+      { "imgLink": "/images/skills/typescript.png" },
+      { "imgLink": "/images/skills/mongodb.png" }
+    ]
+  }
+},
+
+  "contactData": {
+    "contactInfo": [
+      {
+        "icon": "chat-left-dots-fill",
+        "title": "Send an email",
+        "text": "I’m ready to turn your ideas into powerful digital solutions.",
+        "emailLink": "majd.edelbi@gmail.com"
+      },
+      {
+ 
+  "icon": "whatsapp",
+  "title": "Send a Message",
+  "text": "Let’s chat on WhatsApp — feel free to reach out with your ideas, questions, or collaborations."
+ 
+
+      }
+    ],
+"contactForm": {
+  "title": "Have a project in mind? Let’s build something amazing.",
+  "text": "Tell me about your idea or challenge — I’m always excited to collaborate and create."
+}
+
+  },
+  "footerData": {
+    "ImgLink": "/images/about-banner.png",
+    "name": "Majd Aledelbi"
+  },
+  "socialData": [
+ 
+         {
+        "link": "https://wa.me/966581826462",
+        "icon": "whatsapp"
+      },
+      {
+        "link": "https://www.linkedin.com/in/majd-aledelbi-123129234/",
+        "icon": "linkedin"
+      },
+      {
+        "link": "https://github.com/MajdEdlbi",
+        "icon": "github"
+      }
+  ]
+}
