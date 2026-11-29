@@ -11,3 +11,12 @@
 # production
 /build
 
+
+# Vite build
+/dist
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.env
